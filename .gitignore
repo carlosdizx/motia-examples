@@ -1,0 +1,10 @@
+example-1/node_modules
+python_modules
+.venv
+venv
+.motia
+.mermaid
+dist
+*.pyc
+package-lock.json
+.idea/

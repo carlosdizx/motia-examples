@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pet-store",
+    "config": {
+      "steps\\petstore\\state-audit-cron.step.ts": {
+        "x": -187,
+        "y": 65
+      },
+      "steps\\petstore\\process-food-order.step.ts": {
+        "x": -185,
+        "y": 374
+      },
+      "steps\\petstore\\notification.step.ts": {
+        "x": 603,
+        "y": 216
+      },
+      "steps\\petstore\\api.step.ts": {
+        "x": -624,
+        "y": 360
+      }
+    }
+  }
+]
